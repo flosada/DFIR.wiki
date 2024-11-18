@@ -10,4 +10,18 @@
 ## Disk
 * Exterro FTK Imager: https://www.exterro.com/digital-forensics-software/ftk-imager
 
+## Network
+* Wireshark: https://www.wireshark.org/
+
 # Analysis
+## Memory
+* Volatility
+
+## Disk
+* 
+
+## Network
+* Wireshark: https://www.wireshark.org/
+
+# Other
+* Magnet Encrypted Disk Detector: https://www.magnetforensics.com/resources/encrypted-disk-detector/
