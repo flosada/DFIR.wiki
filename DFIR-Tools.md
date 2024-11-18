@@ -23,6 +23,7 @@
 
 ## Network
 * Wireshark: https://www.wireshark.org/
+* NetworkMiner: https://www.netresec.com/?page=NetworkMiner
 
 # Other
 * Magnet Encrypted Disk Detector: https://www.magnetforensics.com/resources/encrypted-disk-detector/
