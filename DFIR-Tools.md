@@ -13,13 +13,15 @@
 
 ## Network
 * Wireshark: https://www.wireshark.org/
+* NetworkMiner: https://www.netresec.com/?page=NetworkMiner
 
 # Analysis
 ## Memory
-* Volatility
+* Volatility: https://github.com/volatilityfoundation/volatility
 
 ## Disk
-* 
+* Sleuth Kit
+* Caine
 
 ## Network
 * Wireshark: https://www.wireshark.org/
